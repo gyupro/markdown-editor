@@ -46,7 +46,7 @@ export async function generateMetadata(
     const description = summary || `${extractedTitle} - FREE 마크다운 에디터로 작성된 문서`;
     
     // 동적 URL 설정
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://markdown.develop-on.co.kr';
+    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://markdown-editor-eight-gold.vercel.app';
     const canonicalUrl = `${baseUrl}/shared/${cleanToken}`;
 
     return {

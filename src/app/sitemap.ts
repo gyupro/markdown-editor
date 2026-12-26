@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://markdown.develop-on.co.kr'
+  const baseUrl = 'https://markdown-editor-eight-gold.vercel.app'
   const locales = ['ko', 'en', 'ja', 'zh']
   const currentDate = new Date()
 

@@ -12,7 +12,7 @@ import {
   sanitizeInput,
 } from '@/utils/validation';
 
-const SITE_URL = 'https://markdown.develop-on.co.kr';
+const SITE_URL = 'https://markdown-editor-eight-gold.vercel.app';
 
 function createServer(): McpServer {
   const server = new McpServer({

@@ -24,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
   weight: ["300", "400", "500", "600", "700"],
 });
 
-const baseUrl = 'https://markdown.develop-on.co.kr';
+const baseUrl = 'https://markdown-editor-eight-gold.vercel.app';
 
 // SEO content for each locale
 const seoContent: Record<Locale, {

@@ -12,7 +12,7 @@ jobs:
     steps:
       - name: Call keepalive endpoint
         run: |
-          response=$(curl -s -w "\n%{http_code}" https://markdown.develop-on.co.kr/api/keepalive)
+          response=$(curl -s -w "\n%{http_code}" https://markdown-editor-eight-gold.vercel.app/api/keepalive)
           http_code=$(echo "$response" | tail -n1)
           body=$(echo "$response" | sed '$d')
 

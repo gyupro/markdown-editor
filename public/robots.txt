@@ -45,7 +45,7 @@ Allow: /ja/
 Allow: /en/
 
 # Sitemap location
-Sitemap: https://markdown.develop-on.co.kr/sitemap.xml
+Sitemap: https://markdown-editor-eight-gold.vercel.app/sitemap.xml
 
 # Crawl-delay for respectful crawling
 Crawl-delay: 1
